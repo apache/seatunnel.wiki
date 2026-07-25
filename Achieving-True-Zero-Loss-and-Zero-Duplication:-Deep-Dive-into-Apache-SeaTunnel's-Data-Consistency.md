@@ -533,4 +533,4 @@ These features make SeaTunnel an ideal choice for building enterprise-level data
 
 ---
 
-> If you have more questions about SeaTunnel's data consistency mechanism, welcome to join the community discussion.
+> If you have more questions about SeaTunnel's data consistency mechanism, welcome to join the community.
